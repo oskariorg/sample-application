@@ -29,10 +29,6 @@ import 'oskari-bundle!oskari-frontend/bundles/framework/userguide';
 import 'oskari-bundle!oskari-frontend/bundles/framework/findbycoordinates';
 import 'oskari-bundle!oskari-frontend/bundles/framework/myfeatures';
 
-// support for 3D-layer type and 2d/3d switcher
-import 'oskari-bundle!oskari-frontend/bundles/mapping/tiles3d';
-import 'oskari-bundle!oskari-frontend/bundles/mapping/dimension-change';
-
 // app-specific (example) bundle. Remove from actual app!!
 import 'oskari-bundle!../../bundles/sample-info';
 
